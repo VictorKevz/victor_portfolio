@@ -157,6 +157,45 @@
     "background": "light-gradient",
     "projects": [
       {
+        "id": "inzwa",
+        "project_name": "Inzwa",
+        "project_title": "AI Shopping Assistant & Analytics",
+        "description": "An AI shopping assistant and analytics platform for Shopify DTC brands that uncovers hidden demand and fixes conversion leaks.",
+        "media": [
+          {
+            "type": "video",
+            "src": "/inzwa/inzwa-widget-720.mp4",
+            "poster": "/inzwa/inzwa-widget-poster.jpg",
+            "alt": "Inzwa AI shopping assistant guiding a user to a product"
+          }
+        ],
+        "tech_stack": [
+          "Vertex AI",
+          "Firebase",
+          "Next.js",
+          "Google Cloud",
+          "Deepgram",
+          "Shopify Theme Extensions"
+        ],
+        "results": {
+          "performance_lighthouse": null,
+          "accessibility_lighthouse": null,
+          "best_practices_lighthouse": null,
+          "seo_lighthouse": null,
+          "other_metrics": [
+            "Closed beta with 5 pilots",
+            "Reduced 2-week catalog generation task to 30 mins using Gemini Vision",
+            "Optimized 200 products for AI search and SEO",
+            "Reduced widget bundle size from 150KB to 100KB using Preact and lazy loading"
+          ]
+        },
+        "links": {
+          "case_study": null,
+          "github": null,
+          "live_site": "https://www.inzwa.co/"
+        }
+      },
+      {
         "id": "fionstar",
         "project_name": "Fion Star",
         "project_title": "Headless Website & Assessment MVP",
@@ -262,59 +301,6 @@
           "case_study_label": "Project Results",
           "github": "https://github.com/VictorKevz/denga-sense",
           "live_site": "https://denga-sense.vercel.app/"
-        }
-      },
-      {
-        "id": "vctr-ai",
-        "project_name": "VCTR AI Assistant",
-        "project_title": "AI-Powered Chatbot System",
-        "description": "Built a full-stack AI assistant focused on structured data handling, faster response times, and reliable user interactions.",
-        "media": [
-          {
-            "type": "image",
-            "src": "/vctr/01-default-chat.webp",
-            "alt": "VCTR AI default chat view with assistant greeting and input field"
-          },
-          {
-            "type": "image",
-            "src": "/vctr/02-active-conversation.webp",
-            "alt": "VCTR AI active conversation showing multi-turn responses and message history"
-          },
-          {
-            "type": "image",
-            "src": "/vctr/03-FAQs-open.webp",
-            "alt": "VCTR AI interface with FAQs panel expanded for quick guidance"
-          },
-          {
-            "type": "image",
-            "src": "/vctr/04-voice-recording.webp",
-            "alt": "VCTR AI chat with voice recording mode enabled for audio input"
-          },
-          {
-            "type": "image",
-            "src": "/vctr/05-chat-deletion-confirmation.webp",
-            "alt": "VCTR AI deletion confirmation dialog for clearing a conversation"
-          }
-        ],
-        "tech_stack": [
-          "React",
-          "Supabase",
-          "Vercel AI SDK"
-        ],
-        "results": {
-          "performance_lighthouse": null,
-          "accessibility_lighthouse": null,
-          "best_practices_lighthouse": null,
-          "seo_lighthouse": null,
-          "other_metrics": [
-            "50% faster response time",
-            "Improved answer relevance via tagged FAQ model"
-          ]
-        },
-        "links": {
-          "case_study": "https://www.linkedin.com/pulse/3-lessons-i-learned-building-my-own-ai-chatbot-from-victor-kuwandira-ztdpe",
-          "github": "https://github.com/VictorKevz/chat-bot",
-          "live_site": "https://chatbot.victorkevz.com/"
         }
       },
       {

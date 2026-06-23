@@ -184,7 +184,7 @@ export default function ProjectsListClient({
         {visibleProjects.map((project, projectIndex) => {
           const thumbnailMap: Record<string, string> = {
             fionstar: "/fionstar/thumbnail.webp",
-            "vctr-ai": "/vctr/01-default-chat.webp",
+            "inzwa": "/inzwa/inzwa-widget-poster.jpg",
             "fem-weather": "/denga-sense/thumbnail.webp",
           };
           const fallbackPoster = thumbnailMap[project.id];

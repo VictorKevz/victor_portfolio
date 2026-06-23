@@ -120,6 +120,7 @@ export function ImageCarousel({
                     muted
                     playsInline
                     autoPlay
+                    loop={totalSlides === 1}
                     preload={isDesktop ? "auto" : "metadata"}
                     aria-label={slide.alt}
                     onEnded={() => onVideoEnd?.(index)}
