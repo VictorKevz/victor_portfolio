@@ -92,12 +92,12 @@
     "items": [
       {
         "id": "headless-dev",
-        "title": "Headless Web Development",
+        "title": "Web Development",
         "bullets": [
           "Decoupled Next.js architecture",
-          "Headless CMS flexibility",
-          "Editor-first content workflows",
-          "Speed and SEO foundations"
+          "Headless CMS integration",
+          "Performance and SEO foundations",
+          "Editor-first content workflows"
         ]
       },
       {
@@ -112,22 +112,22 @@
       },
       {
         "id": "web-apps",
-        "title": "Custom Web Applications",
+        "title": "AI Integrations",
         "bullets": [
-          "React and TypeScript builds",
-          "AI-integrated workflows",
-          "Secure data handling",
-          "Seamless user flows"
+          "LLM-powered product features",
+          "Agentic tool-use architecture",
+          "Voice AI integration",
+          "AI-ready data pipelines"
         ]
       },
       {
         "id": "digital-strategy",
-        "title": "Digital Growth & Strategy",
+        "title": "Shopify & E-commerce",
         "bullets": [
-          "Streamlined digital workflows",
-          "Cohesive content strategy",
-          "Data-informed decisions",
-          "Visitor-to-user conversion"
+          "Custom Shopify themes & storefronts",
+          "Admin API & app integrations",
+          "Product catalog structuring & sync",
+          "Conversion-focused storefront UX"
         ]
       }
     ]
@@ -345,6 +345,24 @@
     },
     "work": [
       {
+        "dateRange": "APRIL 2026 — PRESENT",
+        "location": "OULU, FINLAND",
+        "role": "FOUNDER & CEO",
+        "company": "Inzwa",
+        "achievements": [
+          "Founded and built a full-stack AI-powered demand intelligence platform for e-commerce merchants from the ground up.",
+          "Onboarded 5 pilot merchants to production, validating real-world demand for AI-driven merchandising insights.",
+          "Designed and shipped a storefront AI voice and chat widget with tool-use agent architecture for live customer conversations.",
+          "Led product, engineering, and business strategy end-to-end as founder and CEO."
+        ],
+        "tags": [
+          "AI AGENTS",
+          "FIREBASE",
+          "SHOPIFY API",
+          "NEXT.JS"
+        ]
+      },
+      {
         "dateRange": "DEC 2025 — PRESENT",
         "location": "OULU, FINLAND",
         "role": "JUNIOR DEVELOPER TRAINEE",
@@ -450,21 +468,21 @@
       },
       {
         "id": "backend",
-        "label": "Back-end",
+        "label": "Back-end & Cloud",
         "items": [
-          "REST APIs",
-          "Supabase",
           "Firebase",
-          "Serverless"
+          "Google Cloud",
+          "REST & GraphQL APIs",
+          "WordPress"
         ]
       },
       {
         "id": "tooling",
-        "label": "Tooling",
+        "label": "AI & Integrations",
         "items": [
-          "WordPress",
-          "Contentful",
-          "Vercel",
+          "Vertex AI / Gemini",
+          "Deepgram (Voice AI)",
+          "Shopify API",
           "Vercel AI SDK"
         ]
       },

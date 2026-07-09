@@ -1,8 +1,8 @@
 import Image from "next/image";
 import StorageIcon from "@mui/icons-material/Storage";
 import PsychologyIcon from "@mui/icons-material/Psychology";
-import WebIcon from "@mui/icons-material/Web";
-import InsightsIcon from "@mui/icons-material/Insights";
+import AutoAwesomeIcon from "@mui/icons-material/AutoAwesome";
+import StorefrontIcon from "@mui/icons-material/Storefront";
 import ChevronRightIcon from "@mui/icons-material/ChevronRight";
 import type { Locale } from "@/lib/i18n/config";
 import { getTranslation } from "@/lib/i18n/translations";
@@ -36,8 +36,8 @@ export default function ServicesSection({ locale }: ServicesSectionProps) {
   > = {
     "headless-dev": { Icon: StorageIcon, gradient: "gradient-primary" },
     "ux-design": { Icon: PsychologyIcon, gradient: "gradient-secondary" },
-    "web-apps": { Icon: WebIcon, gradient: "gradient-primary" },
-    "digital-strategy": { Icon: InsightsIcon, gradient: "gradient-secondary" },
+    "web-apps": { Icon: AutoAwesomeIcon, gradient: "gradient-primary" },
+    "digital-strategy": { Icon: StorefrontIcon, gradient: "gradient-secondary" },
   };
 
   return (

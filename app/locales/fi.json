@@ -92,12 +92,12 @@
     "items": [
       {
         "id": "headless-dev",
-        "title": "Headless-verkkokehitys",
+        "title": "Web-kehitys",
         "bullets": [
           "Hajautettu Next.js-arkkitehtuuri",
-          "Headless CMS -joustavuus",
-          "Sisällöntuotannon vapaus",
-          "Nopeus ja SEO-perusta"
+          "Headless CMS -integraatiot",
+          "Suorituskyky ja SEO-perusta",
+          "Sisällöntuotannon vapaus"
         ]
       },
       {
@@ -112,22 +112,22 @@
       },
       {
         "id": "web-apps",
-        "title": "Räätälöidyt verkkosovellukset",
+        "title": "Tekoälyintegraatiot",
         "bullets": [
-          "React- ja TypeScript-toteutus",
-          "Tekoälyllä tehostetut työkalut",
-          "Tietoturvallinen datankäsittely",
-          "Sujuvat käyttäjäpolut"
+          "LLM-pohjaiset tuoteominaisuudet",
+          "Agenttipohjainen työkaluarkkitehtuuri",
+          "Ääni-AI-integraatiot",
+          "Tekoälyvalmiit dataputket"
         ]
       },
       {
         "id": "digital-strategy",
-        "title": "Digitaalinen kasvu ja strategia",
+        "title": "Shopify & verkkokauppa",
         "bullets": [
-          "Sujuvat digitaaliset työnkulut",
-          "Yhtenäinen sisältöstrategia",
-          "Tietoon perustuvat valinnat",
-          "Vierailijasta uskolliseksi"
+          "Räätälöidyt Shopify-teemat ja verkkokaupat",
+          "Admin API- ja sovellusintegraatiot",
+          "Tuotekatalogin rakenne ja synkronointi",
+          "Konversio-optimoitu ostokokemus"
         ]
       }
     ]
@@ -345,6 +345,24 @@
     },
     "work": [
       {
+        "dateRange": "HUHTIKUU 2026 — NYKYHETKI",
+        "location": "OULU, FINLAND",
+        "role": "PERUSTAJA & TOIMITUSJOHTAJA",
+        "company": "Inzwa",
+        "achievements": [
+          "Perusti ja rakensi tekoälypohjaisen kysyntäanalytiikka-alustan verkkokauppiaille alusta asti.",
+          "Otti käyttöön 5 pilottikauppiasta tuotannossa, validoiden todellisen kysynnän tekoälypohjaisille myyntinäkemyksille.",
+          "Suunnitteli ja julkaisi verkkokaupan tekoälypohjaisen ääni- ja chat-widgetin työkalukäyttöisellä agenttiarkkitehtuurilla.",
+          "Vastasi tuotteesta, teknologiasta ja liiketoimintastrategiasta kokonaisvaltaisesti perustajana ja toimitusjohtajana."
+        ],
+        "tags": [
+          "TEKOÄLYAGENTIT",
+          "FIREBASE",
+          "SHOPIFY API",
+          "NEXT.JS"
+        ]
+      },
+      {
         "dateRange": "DEC 2025 — PRESENT",
         "location": "OULU, FINLAND",
         "role": "NUOREMPI KEHITTÄJÄHARJOITTELIJA",
@@ -450,21 +468,21 @@
       },
       {
         "id": "backend",
-        "label": "Back-end",
+        "label": "Back-end & Cloud",
         "items": [
-          "REST APIs",
-          "Supabase",
           "Firebase",
-          "Serverless"
+          "Google Cloud",
+          "REST & GraphQL APIs",
+          "WordPress"
         ]
       },
       {
         "id": "tooling",
-        "label": "Tooling",
+        "label": "AI & Integrations",
         "items": [
-          "WordPress",
-          "Contentful",
-          "Vercel",
+          "Vertex AI / Gemini",
+          "Deepgram (Voice AI)",
+          "Shopify API",
           "Vercel AI SDK"
         ]
       },
