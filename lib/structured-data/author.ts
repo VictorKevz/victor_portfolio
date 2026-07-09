@@ -4,8 +4,8 @@ import { getTranslation } from "@/lib/i18n/translations";
 
 export function generateAuthorSchema(locale: Locale): object {
   const baseUrl = siteConfig.site.url;
-  const imageUrl = siteConfig.organization.logo
-    ? `${baseUrl}${siteConfig.organization.logo}`
+  const imageUrl = siteConfig.author.image
+    ? `${baseUrl}${siteConfig.author.image}`
     : undefined;
   const name = getTranslation(locale, "author.name");
   const role = getTranslation(locale, "author.role");
@@ -20,7 +20,7 @@ export function generateAuthorSchema(locale: Locale): object {
     email: siteConfig.author.email,
     url: siteConfig.author.website,
     ...(imageUrl ? { image: imageUrl } : {}),
-    sameAs: siteConfig.author.website ? [siteConfig.author.website] : [],
+    sameAs: siteConfig.author.sameAs ?? [],
   };
 }
 

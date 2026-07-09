@@ -31,19 +31,41 @@ export async function generateMetadata({
   const title = getTranslation(locale, "meta.title");
   const description = getTranslation(locale, "meta.description");
   const keywords = getTranslation(locale, "meta.keywords");
+  const imageAlt = getTranslation(locale, "hero.imageAlt");
+
+  const resolvedTitle = typeof title === "string" ? title : siteConfig.site.name;
+  const resolvedDescription =
+    typeof description === "string"
+      ? description
+      : siteConfig.site.description;
+  const ogImage = {
+    url: "/victor-headshot.jpg",
+    width: 938,
+    height: 938,
+    alt: typeof imageAlt === "string" ? imageAlt : siteConfig.author.name,
+  };
 
   return {
-    title: typeof title === "string" ? title : siteConfig.site.name,
-    description:
-      typeof description === "string"
-        ? description
-        : siteConfig.site.description,
+    title: resolvedTitle,
+    description: resolvedDescription,
     keywords:
       Array.isArray(keywords) && keywords.every((k) => typeof k === "string")
         ? (keywords as string[])
         : undefined,
-    alternates: {
-      canonical: defaultUrl,
+    openGraph: {
+      title: resolvedTitle,
+      description: resolvedDescription,
+      url: defaultUrl,
+      siteName: siteConfig.site.name,
+      images: [ogImage],
+      locale: locale === "fi" ? "fi_FI" : "en_US",
+      type: "website",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: resolvedTitle,
+      description: resolvedDescription,
+      images: [ogImage.url],
     },
   };
 }

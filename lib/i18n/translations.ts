@@ -17,7 +17,7 @@ export function getTranslation(locale: Locale, key: string): TranslationValue {
     value = value?.[k];
   }
 
-  return value || key;
+  return value !== undefined && value !== null ? value : key;
 }
 
 export function interpolate(template: string, values: Record<string, string>): string {

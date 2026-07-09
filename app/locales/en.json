@@ -1,16 +1,18 @@
 {
   "meta": {
-    "title": "Victor Kuwandira – Frontend Developer | React, Next.js, TypeScript",
-    "description": "Portfolio of Victor Kuwandira, frontend-focused software developer. Showcasing projects in React, Next.js, TypeScript, and AI-powered integrations. Explore case studies, coding work, and tech insights.",
+    "title": "Victor Kuwandira – Full-Stack Developer & Founder of Inzwa",
+    "description": "Victor Kuwandira is a full-stack developer and founder of Inzwa, an AI-powered platform for e-commerce merchants. Building with React, Next.js, TypeScript, AI integrations, and Shopify APIs.",
     "keywords": [
-      "Frontend developer",
+      "Victor Kuwandira",
+      "Full-stack developer",
+      "Founder of Inzwa",
+      "AI integrations",
+      "Shopify development",
+      "Next.js developer",
       "React developer",
-      "Next.js",
       "TypeScript",
-      "web development portfolio",
-      "AI integration",
-      "software projects",
-      "UX/UI collaboration"
+      "E-commerce development",
+      "Oulu Finland web developer"
     ]
   },
   "site": {
@@ -18,22 +20,22 @@
   },
   "author": {
     "name": "Victor Kuwandira",
-    "role": "Frontend Developer",
-    "bio": ""
+    "role": "Full-Stack Developer & Founder of Inzwa",
+    "bio": "Full-stack developer specializing in React, Next.js, and TypeScript, with hands-on experience building AI-powered products and Shopify integrations as founder of Inzwa, a demand intelligence platform for e-commerce merchants."
   },
   "organization": {
     "name": "Victor Kuwandira",
-    "description": ""
+    "description": "Personal freelance practice of Victor Kuwandira, offering web development, AI integration, and Shopify e-commerce services for businesses worldwide."
   },
   "topics": [
-    "Frontend developer",
-    "React developer",
+    "Full-stack development",
+    "React",
     "Next.js",
     "TypeScript",
-    "web development portfolio",
-    "AI integration",
-    "software projects",
-    "UX/UI collaboration"
+    "AI integrations",
+    "Shopify development",
+    "E-commerce platforms",
+    "Founder & product engineering"
   ],
   "header": {
     "menu": {

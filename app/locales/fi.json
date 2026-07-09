@@ -1,16 +1,18 @@
 {
   "meta": {
-    "title": "Victor Kuwandira – Frontend-kehittäjä | React, Next.js, TypeScript",
-    "description": "Victor Kuwandira portfolio: frontend-kehittäjä, joka erikoistunut Reactiin, Next.js:ään ja TypeScriptiin. Tutustu projekteihin, koodinäytteisiin ja teknisiin ratkaisuihin.",
+    "title": "Victor Kuwandira – Full-Stack-kehittäjä & Inzwan perustaja",
+    "description": "Victor Kuwandira on full-stack-kehittäjä ja Inzwan perustaja – tekoälypohjainen alusta verkkokauppiaille. Työkaluina React, Next.js, TypeScript, tekoälyintegraatiot ja Shopify-kehitys.",
     "keywords": [
-      "Frontend-kehittäjä",
+      "Victor Kuwandira",
+      "Full-stack-kehittäjä",
+      "Inzwan perustaja",
+      "Tekoälyintegraatiot",
+      "Shopify-kehitys",
+      "Next.js-kehittäjä",
       "React-kehittäjä",
-      "Next.js",
       "TypeScript",
-      "web-kehitys",
-      "ohjelmistoprojektit",
-      "UX/UI-yhteistyö",
-      "AI-integraatio"
+      "Verkkokauppakehitys",
+      "Oulu web-kehittäjä"
     ]
   },
   "site": {
@@ -18,22 +20,22 @@
   },
   "author": {
     "name": "Victor Kuwandira",
-    "role": "Frontend-kehittäjä",
-    "bio": ""
+    "role": "Full-Stack-kehittäjä & Inzwan perustaja",
+    "bio": "Full-stack-kehittäjä, joka on erikoistunut Reactiin, Next.js:ään ja TypeScriptiin. Inzwan perustajana rakentanut tekoälypohjaisia tuotteita ja Shopify-integraatioita verkkokauppiaille."
   },
   "organization": {
     "name": "Victor Kuwandira",
-    "description": ""
+    "description": "Victor Kuwandiran freelance-toiminta, joka tarjoaa web-kehitystä, tekoälyintegraatioita ja Shopify-verkkokauppapalveluita yrityksille ympäri maailmaa."
   },
   "topics": [
-    "Frontend-kehittäjä",
-    "React-kehittäjä",
+    "Full-stack-kehitys",
+    "React",
     "Next.js",
     "TypeScript",
-    "web-kehitys",
-    "ohjelmistoprojektit",
-    "UX/UI-yhteistyö",
-    "AI-integraatio"
+    "Tekoälyintegraatiot",
+    "Shopify-kehitys",
+    "Verkkokauppa-alustat",
+    "Perustaja & tuotekehitys"
   ],
   "header": {
     "menu": {
