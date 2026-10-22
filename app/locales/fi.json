@@ -166,9 +166,9 @@
         "media": [
           {
             "type": "video",
-            "src": "/inzwa/inzwa-widget-720.mp4",
-            "poster": "/inzwa/inzwa-widget-poster.jpg",
-            "alt": "Inzwa AI -ostosavustaja opastaa käyttäjää tuotteen löytämisessä"
+            "src": "/inzwa/inzwa-ad-720.mp4",
+            "poster": "/inzwa/inzwa-ad-poster.jpg",
+            "alt": "Inzwan tuotevideo: ostajien kysymykset tuotesivulla muuttuvat oivalluksiksi, joiden pohjalta kauppias toimii"
           }
         ],
         "tech_stack": [

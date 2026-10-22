@@ -166,9 +166,9 @@
         "media": [
           {
             "type": "video",
-            "src": "/inzwa/inzwa-widget-720.mp4",
-            "poster": "/inzwa/inzwa-widget-poster.jpg",
-            "alt": "Inzwa AI shopping assistant guiding a user to a product"
+            "src": "/inzwa/inzwa-ad-720.mp4",
+            "poster": "/inzwa/inzwa-ad-poster.jpg",
+            "alt": "Inzwa product video: shopper questions on the product page become insights the merchant acts on"
           }
         ],
         "tech_stack": [
